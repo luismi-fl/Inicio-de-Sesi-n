@@ -1,0 +1,8 @@
+  body { font-family: Arial, sans-serif; max-width: 400px; margin: 20px auto; }
+    h2 { margin-top: 24px; }
+    input { display: block; margin: 8px 0; padding: 6px; width: 100%; }
+    button { margin: 8px 0; padding: 6px; width: 100%; }
+    .msg { margin-top: 6px; font-size: 0.9em; }
+    .ok { color: green; }
+    .err { color: red; }
+    .toggle { cursor: pointer; font-size: 0.8em; color: blue; }

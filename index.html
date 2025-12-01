@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Desafio Inicio de Sesion</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="main.js"></script>
+</head>
+<body>
+  <h1>CREAR CUENTA E INICIO DE SESION</h1>
+
+  
+  <h2>Registro</h2>
+  <input id="reg_email" placeholder="Email">
+  <div style="position:relative">
+    <input id="reg_pass" type="password" placeholder="Contraseña">
+    <span class="toggle" onclick="togglePass('reg_pass')">👁 Mostrar</span>
+  </div>
+  <button onclick="register()">Registrar</button>
+  <div id="reg_msg" class="msg"></div>
+
+  
+  <h2>Login</h2>
+  <input id="log_email" placeholder="Email">
+  <div style="position:relative">
+    <input id="log_pass" type="password" placeholder="Contraseña">
+    <span class="toggle" onclick="togglePass('log_pass')">👁 Mostrar</span>
+  </div>
+  <button onclick="login()">Entrar</button>
+  <div id="log_msg" class="msg"></div>
+
+  
+  <h2>Recuperar contraseña</h2>
+  <input id="rec_email" placeholder="Email">
+  <div style="position:relative">
+    <input id="rec_newpass" type="password" placeholder="Nueva contraseña">
+    <span class="toggle" onclick="togglePass('rec_newpass')">👁 Mostrar</span>
+  </div>
+  <button onclick="reset()">Resetear</button>
+  <div id="rec_msg" class="msg"></div>
+
+</body>
+</html>
